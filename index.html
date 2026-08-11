@@ -1,0 +1,471 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="SheBuilds is a community for women in technology, engineering, entrepreneurship, and innovation — turning ideas into impact.">
+  <meta name="theme-color" content="#0f0d15">
+  <title>SheBuilds — Where women build what's next</title>
+
+  <link rel="icon" href="images/Logo.png" type="image/png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header" data-header>
+    <nav class="site-nav" aria-label="Primary">
+      <a class="site-nav__brand" href="#home" aria-label="SheBuilds home">
+        <span class="site-nav__mark" aria-hidden="true"></span>
+        <span class="site-nav__name">SheBuilds</span>
+      </a>
+
+      <ul class="site-nav__links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#community">Community</a></li>
+        <li><a href="#events">Events</a></li>
+        <li><a href="#resources">Resources</a></li>
+      </ul>
+
+      <div class="site-nav__actions">
+        <a class="btn btn--nav" href="#join">Join Us</a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" data-nav-toggle>
+          <span class="sr-only">Toggle menu</span>
+          <span class="nav-toggle__bar" aria-hidden="true"></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero__bg" aria-hidden="true"></div>
+
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <p class="hero__eyebrow">Where women build what&rsquo;s next.</p>
+
+          <h1 class="hero__title" id="hero-title">
+            SheBuilds<span class="hero__title-dot">.</span>
+          </h1>
+
+          <p class="hero__lede">
+            A community for women in technology, engineering, entrepreneurship, and innovation &mdash; turning ideas into impact.
+          </p>
+
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#join">
+              Join SheBuilds
+            </a>
+            <a class="btn btn--ghost" href="#community">
+              Explore the Community
+              <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                <path d="M3 8h10m0 0-4-4m4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero__visual">
+          <div class="hero__visual-glow" aria-hidden="true"></div>
+
+          <figure class="hero-card hero-card--main">
+            <img src="images/hero-portrait.jpg" alt="Portrait of a woman from the SheBuilds community" width="399" height="501" fetchpriority="high" decoding="async">
+          </figure>
+
+          <figure class="hero-card hero-card--stack">
+            <img src="images/hero-portrait-2.jpg" alt="Another portrait from the SheBuilds community" width="399" height="501" loading="lazy" decoding="async">
+          </figure>
+
+          <figure class="hero-card hero-card--community">
+            <img src="images/hero-community.jpg" alt="Women collaborating at a SheBuilds tech event" width="1280" height="720" loading="lazy" decoding="async">
+            <figcaption class="hero-card__caption">
+              <span class="hero-card__live" aria-hidden="true"></span>
+              SheBuilds Community
+            </figcaption>
+          </figure>
+
+          <div class="float-badge">
+            <span class="float-badge__avatars" aria-hidden="true">
+              <img src="images/avatar-1.jpg" alt="" width="96" height="96" loading="lazy" decoding="async">
+              <img src="images/avatar-2.jpg" alt="" width="96" height="96" loading="lazy" decoding="async">
+              <img src="images/avatar-3.jpg" alt="" width="96" height="96" loading="lazy" decoding="async">
+              <img src="images/avatar-4.jpg" alt="" width="96" height="96" loading="lazy" decoding="async">
+            </span>
+            <span class="float-badge__text"><strong>500+</strong> Women Building</span>
+          </div>
+
+          <p class="float-chip" aria-hidden="true">Build &bull; Connect &bull; Grow</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="about" aria-labelledby="about-title" data-spy>
+      <div class="container">
+        <div class="about__grid">
+          <div class="about__media" data-reveal>
+            <figure class="about__frame">
+              <img src="images/5.jpg" alt="A SheBuilds gathering in full swing" width="800" height="800" loading="lazy" decoding="async">
+            </figure>
+            <div class="about__stamp" aria-hidden="true">
+              <span class="about__stamp-num">500+</span>
+              <span class="about__stamp-label">women building together</span>
+            </div>
+          </div>
+
+          <div class="about__content">
+            <p class="section__eyebrow" data-reveal>About SheBuilds</p>
+            <h2 class="section__title" id="about-title" data-reveal>
+              A home for women who build what&rsquo;s next.
+            </h2>
+            <p class="section__lead" data-reveal>
+              SheBuilds is a community for women in technology, engineering, entrepreneurship, and
+              innovation. We gather, learn, build, and lift one another &mdash; turning ideas into
+              impact, together.
+            </p>
+
+            <ul class="about__points">
+              <li data-reveal>
+                <span class="about__point-icon" aria-hidden="true"></span>
+                <div>
+                  <strong>Mentorship &amp; growth</strong>
+                  <p>Paired guidance from women who&rsquo;ve shipped, scaled, and led.</p>
+                </div>
+              </li>
+              <li data-reveal>
+                <span class="about__point-icon" aria-hidden="true"></span>
+                <div>
+                  <strong>Build together</strong>
+                  <p>Hands-on sprints, hack days, and projects with real-world outcomes.</p>
+                </div>
+              </li>
+              <li data-reveal>
+                <span class="about__point-icon" aria-hidden="true"></span>
+                <div>
+                  <strong>Safe space to lead</strong>
+                  <p>Belonging, sponsorship, and visibility &mdash; at every stage of your path.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <dl class="about__stats" aria-label="Community milestones">
+          <div data-reveal>
+            <dt>500+</dt>
+            <dd>Women building</dd>
+          </div>
+          <div data-reveal>
+            <dt>120+</dt>
+            <dd>Events a year</dd>
+          </div>
+          <div data-reveal>
+            <dt>40+</dt>
+            <dd>Mentors &amp; allies</dd>
+          </div>
+          <div data-reveal>
+            <dt>12</dt>
+            <dd>Cities worldwide</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section community" id="community" aria-labelledby="community-title" data-spy>
+      <div class="container">
+        <div class="section__head" data-reveal>
+          <p class="section__eyebrow">Community</p>
+          <h2 class="section__title" id="community-title">Meet the women building</h2>
+          <p class="section__lead">
+            Engineers, founders, designers, and dreamers &mdash; a glimpse of the faces behind SheBuilds.
+          </p>
+        </div>
+
+        <div class="community__carousel" data-reveal>
+          <div class="community__track" data-carousel-track>
+            <ul class="community__group" role="list">
+              <li class="member-card">
+            <figure class="member-card__media">
+              <img src="images/c1.jpg" alt="Portrait of a SheBuilds member" width="399" height="501" loading="lazy" decoding="async">
+            </figure>
+            <div class="member-card__meta">
+              <h3>Ananya Rao</h3>
+              <p>Full-stack engineer</p>
+            </div>
+          </li>
+          <li class="member-card">
+            <figure class="member-card__media">
+              <img src="images/c2.jpg" alt="Portrait of a SheBuilds member" width="399" height="501" loading="lazy" decoding="async">
+            </figure>
+            <div class="member-card__meta">
+              <h3>Zoe Mensah</h3>
+              <p>Product designer</p>
+            </div>
+          </li>
+          <li class="member-card">
+            <figure class="member-card__media">
+              <img src="images/c3.jpg" alt="Portrait of a SheBuilds member" width="399" height="501" loading="lazy" decoding="async">
+            </figure>
+            <div class="member-card__meta">
+              <h3>Lena Ivanova</h3>
+              <p>Data scientist</p>
+            </div>
+          </li>
+          <li class="member-card">
+            <figure class="member-card__media">
+              <img src="images/c4.jpg" alt="Portrait of a SheBuilds member" width="399" height="501" loading="lazy" decoding="async">
+            </figure>
+            <div class="member-card__meta">
+              <h3>Priya Sharma</h3>
+              <p>Founder &amp; CEO</p>
+            </div>
+          </li>
+          <li class="member-card">
+            <figure class="member-card__media">
+              <img src="images/c5.jpg" alt="Portrait of a SheBuilds member" width="399" height="501" loading="lazy" decoding="async">
+            </figure>
+            <div class="member-card__meta">
+              <h3>Maya Chen</h3>
+              <p>ML researcher</p>
+            </div>
+          </li>
+          <li class="member-card">
+            <figure class="member-card__media">
+              <img src="images/c6.jpg" alt="Portrait of a SheBuilds member" width="399" height="501" loading="lazy" decoding="async">
+            </figure>
+            <div class="member-card__meta">
+              <h3>Amara Okafor</h3>
+              <p>DevOps engineer</p>
+            </div>
+          </li>
+          <li class="member-card">
+            <figure class="member-card__media">
+              <img src="images/c7.jpg" alt="Portrait of a SheBuilds member" width="399" height="501" loading="lazy" decoding="async">
+            </figure>
+            <div class="member-card__meta">
+              <h3>Hana Suzuki</h3>
+              <p>UX strategist</p>
+            </div>
+          </li>
+        </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section events" id="events" aria-labelledby="events-title" data-spy>
+      <div class="container">
+        <div class="section__head" data-reveal>
+          <p class="section__eyebrow">Events</p>
+          <h2 class="section__title" id="events-title">Workshops, talks &amp; builds</h2>
+          <p class="section__lead">
+            From intimate roundtables to weekend hackathons &mdash; join us in person or online.
+          </p>
+        </div>
+
+        <div class="events__grid">
+          <article class="event-card" data-reveal>
+            <figure class="event-card__media">
+              <img src="images/1.jpeg" alt="People at a SheBuilds event" width="1600" height="1200" loading="lazy" decoding="async">
+              <span class="event-card__tag">Hackathon</span>
+            </figure>
+            <div class="event-card__body">
+              <p class="event-card__date">Sep 19 &mdash; 21, 2026</p>
+              <h3>48-Hour Build Sprint</h3>
+              <p class="event-card__meta">In person &middot; Bengaluru</p>
+              <a class="event-card__link" href="#join">Reserve a spot
+                <svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none">
+                  <path d="M3 8h10m0 0-4-4m4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="event-card" data-reveal>
+            <figure class="event-card__media">
+              <img src="images/2.png" alt="Attendees at a SheBuilds conference" width="1920" height="1080" loading="lazy" decoding="async">
+              <span class="event-card__tag">Conference</span>
+            </figure>
+            <div class="event-card__body">
+              <p class="event-card__date">Oct 10, 2026</p>
+              <h3>Build Forward Summit</h3>
+              <p class="event-card__meta">In person &middot; Mumbai</p>
+              <a class="event-card__link" href="#join">Reserve a spot
+                <svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none">
+                  <path d="M3 8h10m0 0-4-4m4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="event-card" data-reveal>
+            <figure class="event-card__media">
+              <img src="images/3.jpeg" alt="A panel discussion at a SheBuilds event" width="1600" height="900" loading="lazy" decoding="async">
+              <span class="event-card__tag">Panel</span>
+            </figure>
+            <div class="event-card__body">
+              <p class="event-card__date">Nov 5, 2026</p>
+              <h3>Women in Engineering Talks</h3>
+              <p class="event-card__meta">Online &middot; Live stream</p>
+              <a class="event-card__link" href="#join">Reserve a spot
+                <svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none">
+                  <path d="M3 8h10m0 0-4-4m4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="event-card" data-reveal>
+            <figure class="event-card__media">
+              <img src="images/6.jpeg" alt="A hands-on workshop at a SheBuilds event" width="1500" height="1000" loading="lazy" decoding="async">
+              <span class="event-card__tag">Workshop</span>
+            </figure>
+            <div class="event-card__body">
+              <p class="event-card__date">Dec 4, 2026</p>
+              <h3>Design &amp; Code Jam</h3>
+              <p class="event-card__meta">In person &middot; Delhi</p>
+              <a class="event-card__link" href="#join">Reserve a spot
+                <svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none">
+                  <path d="M3 8h10m0 0-4-4m4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section resources" id="resources" aria-labelledby="resources-title" data-spy>
+      <div class="container">
+        <div class="section__head" data-reveal>
+          <p class="section__eyebrow">Resources</p>
+          <h2 class="section__title" id="resources-title">Tools for the next build</h2>
+          <p class="section__lead">
+            Curated guides, templates, and people to help you move from idea to impact.
+          </p>
+        </div>
+
+        <div class="resources__grid">
+          <a class="resource-card resource-card--media" href="#join" data-reveal>
+            <figure class="resource-card__media">
+              <img src="images/4.jpg" alt="Thumbnail of the SheBuilds playbook" width="358" height="200" loading="lazy" decoding="async">
+            </figure>
+            <div class="resource-card__body">
+              <h3>Founder Playbook</h3>
+              <p>From first pitch to first customer &mdash; a step-by-step guide.</p>
+              <span class="resource-card__link">Read the playbook
+                <svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none">
+                  <path d="M3 8h10m0 0-4-4m4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+            </div>
+          </a>
+
+          <a class="resource-card" href="#join" data-reveal>
+            <span class="resource-card__icon" aria-hidden="true"></span>
+            <div class="resource-card__body">
+              <h3>Mentor Matching</h3>
+              <p>Get paired with a mentor in your field &mdash; in under a week.</p>
+              <span class="resource-card__link">Find a mentor
+                <svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none">
+                  <path d="M3 8h10m0 0-4-4m4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+            </div>
+          </a>
+
+          <a class="resource-card resource-card--media" href="#join" data-reveal>
+            <figure class="resource-card__media">
+              <img src="images/7.jpg" alt="Thumbnail of the SheBuilds engineering templates" width="547" height="365" loading="lazy" decoding="async">
+            </figure>
+            <div class="resource-card__body">
+              <h3>Engineering Templates</h3>
+              <p>Ready-made setups for projects &mdash; CI, design systems, and more.</p>
+              <span class="resource-card__link">Browse templates
+                <svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none">
+                  <path d="M3 8h10m0 0-4-4m4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+            </div>
+          </a>
+
+          <a class="resource-card" href="#join" data-reveal>
+            <span class="resource-card__icon" aria-hidden="true"></span>
+            <div class="resource-card__body">
+              <h3>Career Support</h3>
+              <p>Resume reviews, mock interviews, and referral circles.</p>
+              <span class="resource-card__link">Get support
+                <svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none">
+                  <path d="M3 8h10m0 0-4-4m4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="join" id="join" aria-labelledby="join-title" data-spy>
+      <div class="join__glow" aria-hidden="true"></div>
+      <div class="container join__inner">
+        <p class="section__eyebrow section__eyebrow--center" data-reveal>Join SheBuilds</p>
+        <h2 class="join__title" id="join-title" data-reveal>
+          Ready to build what&rsquo;s next&thinsp;?
+        </h2>
+        <p class="join__lede" data-reveal>
+          Join a community that invests in your ideas. It&rsquo;s free to join &mdash; and always will be.
+        </p>
+        <form class="join__form" data-reveal>
+          <label class="sr-only" for="email">Email address</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+          <button class="btn btn--primary" type="submit">Join SheBuilds</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div class="site-footer__brand">
+        <a class="site-nav__brand" href="#home" aria-label="SheBuilds home">
+          <img class="site-footer__logo" src="images/Logo.png" alt="SheBuilds logo" width="500" height="500" loading="lazy" decoding="async">
+          <span class="site-nav__name">SheBuilds</span>
+        </a>
+        <p>Where women build what&rsquo;s next.</p>
+      </div>
+
+      <nav class="site-footer__col" aria-label="Explore">
+        <h3>Explore</h3>
+        <a href="#about">About</a>
+        <a href="#community">Community</a>
+        <a href="#events">Events</a>
+        <a href="#resources">Resources</a>
+      </nav>
+
+      <nav class="site-footer__col" aria-label="Get involved">
+        <h3>Get involved</h3>
+        <a href="#join">Become a member</a>
+        <a href="#join">Volunteer</a>
+        <a href="#join">Partner with us</a>
+      </nav>
+
+      <div class="site-footer__col">
+        <h3>Follow</h3>
+        <a href="https://www.instagram.com/shebuilds_chennai?igsh=MTkxcGJqangwamtiMw==" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.linkedin.com/company/shebuildsecosystem/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+
+    <div class="container site-footer__bottom">
+      <p>&copy; 2026 SheBuilds. Built by women, for everyone.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
